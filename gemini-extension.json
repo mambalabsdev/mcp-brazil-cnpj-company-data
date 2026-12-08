@@ -1,0 +1,25 @@
+{
+  "name": "mcp-brazil-cnpj-company-data",
+  "version": "1.0.4",
+  "description": "MCP server for Brazil CNPJ Company Data: Brazilian company and partner data from the Receita Federal open data.",
+  "mcpServers": {
+    "mcp-brazil-cnpj-company-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-brazil-cnpj-company-data"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
