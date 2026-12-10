@@ -1,0 +1,52 @@
+{
+  "name": "mamba-brazil-cnpj-company-data",
+  "displayName": "Brazil CNPJ Company Data",
+  "version": "1.0.4",
+  "description": "MCP server for Brazil CNPJ Company Data: Brazilian company and partner data from the Receita Federal open data.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/brazil-cnpj-company-data",
+  "repository": "https://github.com/mambalabsdev/mcp-brazil-cnpj-company-data",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cnpj",
+    "brazil",
+    "receita-federal",
+    "company-data",
+    "kyb",
+    "qsa",
+    "cnae",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/brazil-cnpj-company-data",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-brazil-cnpj-company-data/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-brazil-cnpj-company-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-brazil-cnpj-company-data@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
