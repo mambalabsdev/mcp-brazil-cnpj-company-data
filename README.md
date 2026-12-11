@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Brazil CNPJ Company Data actor on Apify. Brazil
 
 ## What it does
 
-Takes CNPJs and returns one row per company with status, size, capital, CNAE activities, address, phones, Simples and MEI, and tax regime. Partners add one row per partner or administrator.
+Takes CNPJs and returns one row per company with status, size, capital, CNAE activities and sector, company age in years, address, phones, Simples and MEI, and tax regime. Partners add one row per partner or administrator.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
