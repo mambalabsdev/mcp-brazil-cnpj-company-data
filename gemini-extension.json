@@ -1,6 +1,6 @@
 {
   "name": "mcp-brazil-cnpj-company-data",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Brazil CNPJ Company Data: Brazilian company and partner data from the Receita Federal open data.",
   "mcpServers": {
     "mcp-brazil-cnpj-company-data": {
