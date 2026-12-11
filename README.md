@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Brazil CNPJ Company Data actor on Apify. Brazil CNPJ registry data as rows.
 
+![Brazil CNPJ Company Data output sample](docs/screenshots/brazil-cnpj-company-data.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
